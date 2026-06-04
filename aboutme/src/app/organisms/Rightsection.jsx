@@ -5,17 +5,18 @@ import Projectcard from '../molecules/Projectcard';
 
 export default function Rightsection({}) {
     const projects =[
-        {title:"",
+        {title:"Electrochip",
             desc:"Responsive portfolio using HTml and CSS.",
             image:        "/images/electrochip.jpeg",
 github:         "https://github.com/soniasabirali-creator/Electrochip-web",
 live:        "https://electrochip-web.vercel.app",
   },
         {
-            title:"Ecommerce",
-            desc:"Dark modern ecommerce interface.",
-            image:        "https://images.unsplash.com/photo-1460925895917-afdab827c52f",
-link:"https://github.com"
+            title:"Free Quotes",
+            desc:"responsive portfolio using next.js and Tailwind CSS.",
+            image:        "/images/sonu.png",
+github: "https://github.com/soniasabirali-creator/portfoliov2",
+live: "https://portfoliov2-omega-eight.vercel.app/",
 
         },
     ];
