@@ -40,7 +40,7 @@ export default function Leftcontent({active,setActive}) {
 
         <Navitem
         title="Projects"
-        target="Projects"
+        target="projects"
         active={active}
         setActive={setActive}/>
 
@@ -54,7 +54,9 @@ export default function Leftcontent({active,setActive}) {
 
   <a href="mailto:soniasabirali@gmail.com">
 
-    <button className='px-4 py-3 border border-[#d4a017] rounded-full text-[#d4a017] tracking-[3px] hover:bg-[#d4a017] hover:text-black duration-300'>
+    <button className='px-4 py-3 border border-[#d4a017] rounded-full  tracking-[3px] hover:bg-[#d4a017] hover:text-black duration-300   px-4 py-3 rounded-full text-[#d4a017] bg-black font-semibold 
+tracking-[1px] transition-all duration-300
+hover:scale-105 hover:-translate-y-1 hover:shadow-[0_0_25px_#d4a017] '>
 
       Send Message
 
@@ -68,7 +70,9 @@ export default function Leftcontent({active,setActive}) {
 
   <a href="/cv.pdf" download>
 
-    <button className='px-4 py-3 bg-[#d4a017] text-black text-bold rounded-full tracking-[3px] hover:scale-105 duration-300 shadow-[0_0_25px_rgba(212,160,23,0.45)]'>
+    <button className='px-4 py-3 bg-[#d4a017] text-black text-bold rounded-full tracking-[3px] hover:scale-105 duration-300 shadow-[0_0_25px_rgba(212,160,23,0.45)] px-4 py-3 rounded-full bg-[#d4a017]  text-black hover:bg-black hover:text-[#d4a017] font-semibold 
+tracking-[1px] transition-all duration-300
+hover:scale-105 hover:-translate-y-1 hover:shadow-[0_0_25px_#d4a017]'>
 
       Download CV
 

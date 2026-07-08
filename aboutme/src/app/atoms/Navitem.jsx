@@ -8,41 +8,39 @@ export default function Navitem({
 }) {
 
   return (
+<button
+  onClick={() => {
+    setActive(target);
 
-    <button
+    const section = document.getElementById(target);
+    if (section) {
+      section.scrollIntoView({
+        behavior: "smooth",
+      });
+    }
+  }}
+  className={`
+    relative uppercase tracking-[2px] text-lg px-4 py-2
+    transition-all duration-300
 
-      onClick={() => {
+    ${
+      active === target
+        ? "text-[#d4a017]"
+        : "text-white/80 hover:text-[#d4a017]"
+    }
+  `}
+>
+  {title}
 
-        setActive(target);
-
-        const section = document.getElementById(target);
-
-        if (section) {
-
-          section.scrollIntoView({
-            behavior: "smooth",
-          });
-
-        }
-
-      }}
-
-      className={`
-
-      uppercase tracking-[2px] text-lg duration-300
-
-      ${active === target
-        ? "text-white hover:text-[#d4a017] "
-        : "text-white hover:text-yellow-300"
-      }
-
-      `}
-
-    >
-
-      {title}
-
-    </button>
+  {/* ACTIVE UNDERLINE */}
+  <span
+    className={`
+      absolute left-0 -bottom-1 h-[2px] bg-[#d4a017]
+      transition-all duration-300
+      ${active === target ? "w-full" : "w-0"}
+    `}
+  />
+</button>
 
   );
 }
